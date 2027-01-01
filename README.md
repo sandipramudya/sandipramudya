@@ -11,7 +11,7 @@ Currently open to **Full-Time / Remote IT & Software Developer** opportunities!
 - 🔭 Previously delivered custom enterprise systems & automation projects through **[sandicreations.com](https://sandicreations.com)**.
 - 💻 Experienced in full-cycle development: database design, backend logic, responsive UI, user training, and technical documentation (SOP/UAT).
 - ⚡ Bridging **software development** and **industrial engineering** (Mitsubishi/Omron PLCs, RS485 Modbus, ESP32/Arduino).
-- 📫 Reach me at: **[email-sandipratama409@gmail.com](mailto:email-sandipratama409@gmail.com)**.
+- 📫 Reach me at: **[sandipratama409@gmail.com](mailto:email-sandipratama409@gmail.com)**.
 
 ---
 
